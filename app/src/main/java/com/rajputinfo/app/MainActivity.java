@@ -15,6 +15,9 @@ public class MainActivity extends AppCompatActivity {
         WebSettings s = webView.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
+        s.setCacheMode(WebSettings.LOAD_NO_CACHE); // Force new data
+        
+        webView.clearCache(true); // Clear old website cache
         
         webView.setWebViewClient(new WebViewClient() {
             @Override
