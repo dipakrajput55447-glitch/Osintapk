@@ -15,9 +15,9 @@ public class MainActivity extends AppCompatActivity {
         WebSettings s = webView.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
-        s.setCacheMode(WebSettings.LOAD_NO_CACHE); // Force new data
+        s.setCacheMode(WebSettings.LOAD_NO_CACHE); 
         
-        webView.clearCache(true); // Clear old website cache
+        webView.clearCache(true); 
         
         webView.setWebViewClient(new WebViewClient() {
             @Override
@@ -32,7 +32,8 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
         });
-        webView.loadUrl("https://dipakrajput55447-glitch.github.io/Osintwab/index.html");
+        // Added timestamp to bypass cache
+        webView.loadUrl("https://dipakrajput55447-glitch.github.io/Osintwab/index.html?t=" + System.currentTimeMillis());
     }
     @Override public void onBackPressed() { if (webView.canGoBack()) webView.goBack(); else super.onBackPressed(); }
 }
