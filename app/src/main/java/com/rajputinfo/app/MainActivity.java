@@ -19,7 +19,6 @@ public class MainActivity extends AppCompatActivity {
         webView.setWebViewClient(new WebViewClient() {
             @Override
             public void onPageFinished(WebView view, String url) {
-                // Inject Token into WebView
                 String token = new SessionManager(MainActivity.this).getToken();
                 String deviceId = DeviceId.get(MainActivity.this);
                 if (token != null) {

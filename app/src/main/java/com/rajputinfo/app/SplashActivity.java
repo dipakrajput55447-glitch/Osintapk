@@ -7,12 +7,12 @@ public class SplashActivity extends AppCompatActivity {
         
         SessionManager sm = new SessionManager(this);
         String t = sm.getToken(), id = DeviceId.get(this);
-        if(t == null) { new Handler().postDelayed(() -> { startActivity(new Intent(this, LoginActivity.class)); finish(); }, 2000); return; }
+        if(t == null) { new Handler().postDelayed(() -> { startActivity(new Intent(this, LoginActivity.class)); finish(); }, 1500); return; }
         new Handler().postDelayed(() -> {
             ApiClient.verify(t, id, new ApiClient.Callback() {
                 @Override public void onSuccess(JSONObject j) { startActivity(new Intent(SplashActivity.this, MainActivity.class)); finish(); }
                 @Override public void onError(String e) { sm.clear(); startActivity(new Intent(SplashActivity.this, LoginActivity.class)); finish(); }
             });
-        }, 2000);
+        }, 1500);
     }
 }
