@@ -3,9 +3,6 @@ import android.content.Intent; import android.os.Bundle; import android.widget.*
 public class LoginActivity extends AppCompatActivity {
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b); setContentView(R.layout.activity_login);
-        VideoView v = findViewById(R.id.videoView);
-        v.setVideoURI(android.net.Uri.parse("android.resource://" + getPackageName() + "/" + R.raw.background_video));
-        v.setOnPreparedListener(mp -> { mp.setLooping(true); v.start(); });
         
         EditText u = findViewById(R.id.usernameField), p = findViewById(R.id.passwordField);
         Button btn = findViewById(R.id.loginBtn); TextView err = findViewById(R.id.errorText);

@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#030603">
-    <VideoView android:id="@+id/videoView" android:layout_width="match_parent" android:layout_height="match_parent" />
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#050505">
     <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
-        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" android:padding="30dp" android:background="#aa000000">
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RAJPUT INFO" android:textColor="#fff" android:textSize="30sp" android:textStyle="bold" android:layout_gravity="center" android:layout_marginBottom="30dp"/>
-            <EditText android:id="@+id/usernameField" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Enter ID" android:textColor="#fff" android:textColorHint="#888" android:layout_marginBottom="10dp"/>
-            <EditText android:id="@+id/passwordField" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Enter Password" android:inputType="textPassword" android:textColor="#fff" android:textColorHint="#888" android:layout_marginBottom="10dp"/>
-            <TextView android:id="@+id/errorText" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#ff5555" android:gravity="center" android:layout_marginBottom="10dp"/>
-            <Button android:id="@+id/loginBtn" android:layout_width="match_parent" android:layout_height="50dp" android:text="LOGIN" android:backgroundTint="#00ff59" android:textColor="#000" android:textStyle="bold"/>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" android:padding="30dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RAJPUT OSINT" android:textColor="#ff0033" android:textSize="30sp" android:textStyle="bold" android:layout_gravity="center" android:layout_marginBottom="30dp"/>
+            <EditText android:id="@+id/usernameField" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Enter ID" android:textColor="#fff" android:textColorHint="#888" android:layout_marginBottom="10dp" android:backgroundTint="#ff0033"/>
+            <EditText android:id="@+id/passwordField" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Enter Password" android:inputType="textPassword" android:textColor="#fff" android:textColorHint="#888" android:layout_marginBottom="10dp" android:backgroundTint="#ff0033"/>
+            <TextView android:id="@+id/errorText" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#ff0033" android:gravity="center" android:layout_marginBottom="10dp"/>
+            <Button android:id="@+id/loginBtn" android:layout_width="match_parent" android:layout_height="50dp" android:text="LOGIN" android:backgroundTint="#ff0033" android:textColor="#fff" android:textStyle="bold"/>
         </LinearLayout>
     </ScrollView>
 </RelativeLayout>

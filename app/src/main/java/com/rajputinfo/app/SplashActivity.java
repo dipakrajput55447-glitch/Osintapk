@@ -1,12 +1,9 @@
 package com.rajputinfo.app;
-import android.content.Intent; import android.os.Bundle; import android.os.Handler; import android.widget.VideoView;
+import android.content.Intent; import android.os.Bundle; import android.os.Handler;
 import androidx.appcompat.app.AppCompatActivity; import org.json.JSONObject;
 public class SplashActivity extends AppCompatActivity {
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b); setContentView(R.layout.activity_splash);
-        VideoView v = findViewById(R.id.videoView);
-        v.setVideoURI(android.net.Uri.parse("android.resource://" + getPackageName() + "/" + R.raw.background_video));
-        v.setOnPreparedListener(mp -> { mp.setLooping(true); v.start(); });
         
         SessionManager sm = new SessionManager(this);
         String t = sm.getToken(), id = DeviceId.get(this);
